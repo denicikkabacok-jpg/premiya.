@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Премия года 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <p class="eyebrow">THE FRIENDS AWARDS</p>
+      <h1>ПРЕМИЯ <span>ГОДА</span></h1>
+      <p class="subtitle">Один год. Много легенд. Выбираем лучших.</p>
+      <div class="gold-line"></div>
+      <button class="primary hero-button" onclick="showNominations()">Перейти к голосованию</button>
+    </header>
+
+    <section class="status-panel">
+      <div>
+        <strong>Анонимное голосование</strong>
+        <p>Выбирай номинанта в каждой категории. Свой голос можно изменить.</p>
+      </div>
+      <span class="status-pill">2026 AWARDS</span>
+    </section>
+
+    <section id="nominations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ГОЛОСОВАНИЕ</p>
+          <h2>Номинации</h2>
+        </div>
+        <input id="search" type="search" placeholder="Найти номинацию...">
+      </div>
+      <p id="connection-status" class="notice">Подключаемся к голосованию...</p>
+      <div id="nomination-list" class="nomination-grid"></div>
+    </section>
+
+    <footer>THE FRIENDS AWARDS · 2026</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
